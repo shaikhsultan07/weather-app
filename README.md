@@ -14,3 +14,8 @@ Open weather.html in VS Code with Live Server extension.
 - HTML, CSS, JavaScript
 - OpenWeatherMap API
 - fetch() for API calls
+
+## ⚠️ Note
+This is a frontend-only project.
+API key is stored in the HTML file directly.
+Please use your own API key.
